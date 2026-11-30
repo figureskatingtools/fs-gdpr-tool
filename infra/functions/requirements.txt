@@ -2,6 +2,6 @@ azure-functions~=2.4.0
 # True PDF redaction (text removed from the content stream) and full-rewrite
 # saves with garbage collection. AGPL-3.0 — accepted: this repo is public and
 # itself licensed under AGPL-3.0 (see LICENSE).
-pymupdf~=2.1.0
+pymupdf~=2.2.0
 # Second, independent text extractor for the residual-name verification.
-pypdf~=7.0.1
+pypdf~=7.2.0

@@ -8,5 +8,5 @@
 -r requirements.txt
 pytest~=9.2
 pikepdf~=10.18
-reportlab~=5.1.0
+reportlab~=5.1.2
 pillow~=13.0
